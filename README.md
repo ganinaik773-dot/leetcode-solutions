@@ -1,7 +1,7 @@
 # LeetCode Solutions – Portfolio Building
 
-**Name:** Your Name  
-**Roll Number:** Your Roll Number  
+**Name:** Ganesh
+
 **Course:** Portfolio Building (B25CS0311)  
 **Semester:** 3rd Semester, CSE
 
